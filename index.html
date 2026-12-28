@@ -267,15 +267,31 @@ FARO, Creaform, PolyWorks 등 글로벌 기술을 고객 환경에 맞게 연결
 <a class="button" href="contact.html">문의하기 →</a>
 </section>  
 <div id="footer"></div>
+
 <button id="topBtn" onclick="scrollToTop()">↑</button>
+
 <script src="script.js"></script>
 
-<!-- NAVER Analytics -->
-<script type="text/javascript" src="//wcs.pstatic.net/wcslog.js"></script>
+<!-- 네이버 공통 라이브러리 -->
+<script type="text/javascript"
+        src="https://wcs.naver.net/wcslog.js"></script>
+
+<!-- 네이버 애널리틱스 -->
 <script type="text/javascript">
-if(!wcs_add) var wcs_add = {};
-wcs_add["wa"] = "381c941d958236";
-if(window.wcs) {
+if (window.wcs) {
+  if (!window.wcs_add) window.wcs_add = {};
+  window.wcs_add["wa"] = "381c941d958236";
+  wcs_do();
+}
+</script>
+
+<!-- 네이버 광고 전환 추적 -->
+<script type="text/javascript">
+if (window.wcs) {
+  if (!window.wcs_add) window.wcs_add = {};
+  window.wcs_add["wa"] = "s_48037c567d04";
+  if (!window._nasa) window._nasa = {};
+  wcs.inflow();
   wcs_do();
 }
 </script>
